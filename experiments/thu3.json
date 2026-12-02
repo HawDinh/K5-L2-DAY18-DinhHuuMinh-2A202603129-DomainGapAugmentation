@@ -1,0 +1,14 @@
+{
+  "note": "Gia thuyet: lat ngang voi xac suat 0.5 giup tang kha nang tong quat so voi thu2.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

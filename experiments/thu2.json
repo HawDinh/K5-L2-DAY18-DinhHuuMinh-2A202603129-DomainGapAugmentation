@@ -1,0 +1,12 @@
+{
+  "note": "Gia thuyet: giam synthetic tu 200 xuong 100 anh giup han che anh huong domain gap.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

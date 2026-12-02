@@ -1,0 +1,15 @@
+{
+  "note": "Gia thuyet: them mosaic voi xac suat 0.5 giup phat hien vat the nho so voi thu3.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
