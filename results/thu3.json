@@ -1,0 +1,81 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Gia thuyet: lat ngang voi xac suat 0.5 giup tang kha nang tong quat so voi thu2.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 82,
+  "labels": "7fa28e2e8bfe",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 13,
+        "fp": 2,
+        "ap50": 63.4,
+        "recall": 39.4,
+        "precision": 86.7
+      },
+      "car": {
+        "support": 109,
+        "tp": 65,
+        "fp": 20,
+        "ap50": 66.1,
+        "recall": 59.6,
+        "precision": 76.5
+      },
+      "all": {
+        "support": 142,
+        "tp": 78,
+        "fp": 22,
+        "ap50": 64.8,
+        "recall": 54.9,
+        "precision": 78.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 95.6,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 45,
+        "fp": 2,
+        "ap50": 97.7,
+        "recall": 93.8,
+        "precision": 95.7
+      }
+    }
+  }
+}

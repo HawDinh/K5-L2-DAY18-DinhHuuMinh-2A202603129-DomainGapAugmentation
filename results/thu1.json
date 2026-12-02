@@ -1,0 +1,79 @@
+{
+  "name": "thu1",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Gia thuyet: them 200 anh synthetic giup tang AP50 tren anh that so voi real_only.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 81,
+  "labels": "7fa28e2e8bfe",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 9,
+        "fp": 0,
+        "ap50": 52.5,
+        "recall": 27.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 109,
+        "tp": 63,
+        "fp": 15,
+        "ap50": 68.2,
+        "recall": 57.8,
+        "precision": 80.8
+      },
+      "all": {
+        "support": 142,
+        "tp": 72,
+        "fp": 15,
+        "ap50": 60.4,
+        "recall": 50.7,
+        "precision": 82.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 2,
+        "ap50": 99.5,
+        "recall": 92.3,
+        "precision": 92.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 95.8
+      }
+    }
+  }
+}
